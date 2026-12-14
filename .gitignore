@@ -1,0 +1,8 @@
+.env
+secrets/
+out/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

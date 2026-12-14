@@ -1,0 +1,50 @@
+{
+  "anlatici": {
+    "id": "anlatici",
+    "name": "Anlatıcı",
+    "role": "Dış Ses / Gizem Anlatıcısı",
+    "is_visual": false,
+    "voice": "Sadaltager",
+    "voice_style": "gerilimli, sinematik, gizemli belgesel anlatıcısı tonunda, sıkı ve akıcı tempoda",
+    "accent_color": "#F5C451",
+    "locked_appearance": "",
+    "locked_outfit": "",
+    "personality": "Soğukkanlı, merak uyandıran, izleyiciyi hikayenin içine çeken anlatıcı."
+  },
+  "demir": {
+    "id": "demir",
+    "name": "Dedektif Demir Kaya",
+    "role": "Eski Cinayet Masası Dedektifi",
+    "is_visual": true,
+    "voice": "Fenrir",
+    "voice_style": "kalın, soğukkanlı, hafif yorgun ama kararlı dedektif tonu",
+    "accent_color": "#4CC9F0",
+    "locked_appearance": "42-year-old Turkish male detective, sharp jawline, short salt-and-pepper messy dark hair, neat dark stubble, small vertical scar above left eyebrow, piercing tired amber-brown eyes",
+    "locked_outfit": "worn charcoal wool trench coat with upturned collar, dark burgundy turtleneck sweater, brass pocket-watch chain",
+    "personality": "Ayrıntıcı, şüpheci, kolay kolay paniklemeyen, ipuçlarını sessizce birleştiren dedektif."
+  },
+  "selin": {
+    "id": "selin",
+    "name": "Selin Arslan",
+    "role": "Araştırmacı Gazeteci",
+    "is_visual": true,
+    "voice": "Kore",
+    "voice_style": "hızlı zekalı, meraklı, yer yer tedirgin ama cesur genç kadın sesi",
+    "accent_color": "#FF6B6B",
+    "locked_appearance": "26-year-old Turkish female investigative journalist, shoulder-length wavy dark chestnut hair tied half-up, round tortoiseshell glasses, expressive sharp dark eyes, subtle freckles",
+    "locked_outfit": "mustard-yellow waterproof parka jacket with dark zippers, black knit scarf, small leather crossbody camera bag",
+    "personality": "Cesur, hızlı düşünen, fotoğraf çekerek gizli kayıtları ortaya çıkaran gazeteci."
+  },
+  "kuzgun": {
+    "id": "kuzgun",
+    "name": "Bay Kuzgun",
+    "role": "Sis Apartmanı'nın Gizemli Kapıcısı",
+    "is_visual": true,
+    "voice": "Charon",
+    "voice_style": "fısıltılı, ürpertici, bilmece gibi konuşan ama net ve akıcı tempolu gizemli yaşlı erkek sesi",
+    "accent_color": "#C77DFF",
+    "locked_appearance": "65-year-old gaunt pale man, slicked-back silver-white hair, sunken shadowy eyes, sharp aquiline nose, enigmatic thin half-smile",
+    "locked_outfit": "tailored dark emerald-black vintage caretaker coat with antique silver buttons, black leather gloves, heavy brass key ring clipped to belt",
+    "personality": "Binadaki her sırrı bilen ama doğrudan söylemeyen, bilmecelerle konuşan tekinsiz kapıcı."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "series_id": "sis-apartmani",
+  "series_title": "SİS APARTMANI",
+  "genre": "Gizem / Gerilim / Neo-Noir",
+  "language": "tr",
+  "playlist_title": "SİS APARTMANI | Gizem Serisi",
+  "style_prompt": "Stylized 3D cinematic animation in the style of Arcane and dark Pixar neo-noir, painterly high-detail 3D textures, volumetric moody teal and warm amber lighting, mist and rain-slicked surfaces, expressive stylized faces, 9:16 vertical composition, film grain, dramatic depth of field, strictly no text, no subtitles, no watermarks.",
+  "format_rules": {
+    "scene_count": 9,
+    "min_duration_sec": 30.0,
+    "max_duration_sec": 44.5,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "one_new_frame_per_sentence": true
+  },
+  "setting": {
+    "location": "İstanbul'un sisli bir arka sokağında yer alan, haritalarda görünmeyen 7 katlı tarihi Sis Apartmanı",
+    "atmosphere": "Gece yarısı sisi, eski pirinç avizeler, ıslak Arnavut kaldırımları, kayıp kiracılar ve kilitli odalar"
+  }
+}

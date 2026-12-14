@@ -1,0 +1,17 @@
+{
+  "series_id": "sis-apartmani",
+  "next_episode_number": 1,
+  "premise": "İstanbul'un sisli bir arka sokağındaki Sis Apartmanı'nda her ay bir kiracı iz bırakmadan kaybolur. Eski dedektif Demir Kaya ve araştırmacı gazeteci Selin Arslan, binanın gizemli kapıcısı Bay Kuzgun'un sakladığı 7. kat sırrını çözmeye çalışır.",
+  "active_clues": [
+    "Haritada görünmeyen Sis Apartmanı",
+    "Sadece gece yarısından sonra çalışan eski pirinç asansör",
+    "7. kata ait numaralandırılmamış bakır anahtar"
+  ],
+  "open_cliffhanger": "Asansörün 7. kat düğmesi yoktur ama Demir kapının altında taze siyah mürekkeple çizilmiş bir kuzgun işareti bulur.",
+  "character_states": {
+    "demir": "Apartmana yeni adım attı, kayıp kiracı dosyasını elinde tutuyor.",
+    "selin": "Elindeki eski fotoğraf makinesiyle binanın girişini belgeliyor.",
+    "kuzgun": "Lobi gölgelerinin içinden ikiliyi izliyor, elinde ağır anahtar halkası var."
+  },
+  "episodes": []
+}
