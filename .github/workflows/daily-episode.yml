@@ -3,7 +3,7 @@ name: SİS APARTMANI Daily Autopilot
 on:
   schedule:
     # Her gün 19:00 TR (16:00 UTC)
-    - cron: '0 16 * * *'
+    - cron: '50 15 * * *'
   workflow_dispatch:
     inputs:
       publish:
@@ -26,9 +26,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: sis-apartmani-daily
+  cancel-in-progress: false
+
 jobs:
   produce-and-publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -41,8 +46,10 @@ jobs:
 
       - name: Install FFmpeg and Turkish-capable Serif fonts
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          for i in 1 2 3; do
+            sudo apt-get update && sudo apt-get install -y --fix-missing ffmpeg fonts-dejavu-core && break
+            echo "apt-get retry $i..." && sleep 5
+          done
 
       - name: Install Python dependencies
         run: |
@@ -100,5 +107,9 @@ jobs:
           git add state/story_memory.json state/publish_log.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: update story memory & publish log [skip ci]"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main || true
+              git push && break
+              echo "git push retry $i..." && sleep 3
+            done
           fi
